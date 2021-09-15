@@ -1,5 +1,4 @@
-# CS320-TE4M-Project
-
+# CS320 Team4: TE4M
 # TE4M Members and Roles
 Project Manager: Siri Pidatala (ID: spidatala20) 
 
