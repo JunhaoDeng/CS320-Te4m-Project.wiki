@@ -9,7 +9,7 @@ Secretary: Junhao Deng
 
 Customer Liason: Albert Zhou
 
-Undefied: Naman Ranawat and Simon Nathons
+Undefied: Naman Ranawat and Simon Nathans
 
 
 
