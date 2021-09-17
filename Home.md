@@ -8,7 +8,7 @@ Integration Liason: Thomas King
 
 Secretary: Junhao Deng (ID: JunhaoDeng)
 
-Customer Liason: Albert Zhou
+Customer Liason: Albert Zhao (ID: userazhao)
 
 Undefied: Naman Ranawat and Simon Nathans
 
