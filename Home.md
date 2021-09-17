@@ -2,7 +2,7 @@
 # TE4M Members and Roles
 Project Manager: Siri Pidatala (ID: spidatala20) 
 
-Team Leader: Kunj Dedhia
+Team Leader: Kunj Dedhia (ID: kunjdedhia)
 
 Integration Liason: Thomas King
 
@@ -10,7 +10,7 @@ Secretary: Junhao Deng (ID: JunhaoDeng)
 
 Customer Liason: Albert Zhao (ID: userazhao)
 
-Undefied: Naman Ranawat and Simon Nathans
+Undefied: Naman Ranawat (ID: naman159) and Simon Nathans (ID: imnnos)
 
 
 
