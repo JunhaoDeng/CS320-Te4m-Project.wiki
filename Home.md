@@ -4,7 +4,7 @@ Project Manager: Siri Pidatala (ID: spidatala20)
 
 Team Leader: Kunj Dedhia (ID: kunjdedhia)
 
-Integration Liason: Thomas King
+Integration Liason: Thomas King (ID: tomking)
 
 Secretary: Junhao Deng (ID: JunhaoDeng)
 
